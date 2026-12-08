@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 report.csv
 .venv/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+uv.lock
