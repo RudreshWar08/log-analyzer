@@ -37,7 +37,7 @@ The level must be uppercase. Blank lines are ignored. Lines that do not match th
 
 ## Install
 
-Requires Python 3.9 or newer. From the project folder:
+Requires Python 3.10 or newer. From the project folder:
 
 ```
 pip install .
@@ -164,7 +164,7 @@ mypy           # type check: checks the type hints are consistent
 The tests in `tests/` cover parsing, malformed lines, invalid dates, filtering, counting,
 streaming from a generator, progress reporting, CSV output and the command itself.
 The GitHub Actions workflow (`.github/workflows/tests.yml`) runs ruff, mypy and the tests
-on Python 3.9 and 3.12 on every push, then installs the package and runs the command.
+on Python 3.10 and 3.13 on every push, then installs the package and runs the command.
 
 ## Project layout
 

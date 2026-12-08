@@ -7,7 +7,7 @@ name = "log-analyzer"
 version = "1.1.0"
 description = "Summarize a server log file: counts by level, top errors, busiest error hours, CSV output."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []  # standard library only
 
 [project.optional-dependencies]
@@ -25,11 +25,11 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
-ignore = ["UP006", "UP007", "UP035", "UP045"]  # keep typing.List/Optional for Python 3.9
+ignore = ["UP006", "UP007", "UP035", "UP045"]  # keep typing.List/Optional (simple style, easy to read)
 
 [tool.mypy]
 strict = true
